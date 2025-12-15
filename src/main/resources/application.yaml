@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: Weather App
+
+
+openweatherapi:
+  api-key: ${OPENWEATHER_API_KEY:your_default_api_key_here}
+  geocoding-api-url: https://api.openweathermap.org/geo/1.0/direct
+  weather-api-url: https://api.openweathermap.org/data/2.5/weather
